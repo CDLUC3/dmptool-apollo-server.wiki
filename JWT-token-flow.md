@@ -8,7 +8,7 @@ gives a general overview in one chart.
   - The tokens are sent and verified as part of `csrf.ts` middleware on the backend. 
 
 
-flowchart TD
+graph TD;
   subgraph Client["User (Browser/Client)"]
     A1(Signup or Signin Request)
     A2(Use Access Token for GraphQL)
