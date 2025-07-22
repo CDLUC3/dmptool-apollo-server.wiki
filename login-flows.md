@@ -120,7 +120,7 @@ flowchart TD
 
   B --> C{Is token still valid?}
 
-  C -- Yes --> D[Set email as verified in user record]
+  C -- Yes --> D[Set email as verified in userEmail record]
   D --> E[Delete token from database]
   E --> F[Show success message: Email verified]
 
