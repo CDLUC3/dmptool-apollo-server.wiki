@@ -134,7 +134,7 @@ flowchart TD
 ## Email verification workflow
 1. The user receives an email with a verification link that is sent from signing up or creating a new email alias.
 2. User clicks the verification link in the email
-3. If the link contains a valid token, then they receive a message that their email is verified, the verified flag is set to true in the user record, and the token is removed from the database.
+3. If the link contains a valid token (real token and unexpired), then they receive a message that their email is verified, the verified flag is set to true in the user record, and the token is removed from the database.
 4. If no valid token is found, then they receive a message that the verification link is invalid or expired with the message that they may resend another verification link from their user dashboard page (with link to it).
 
 Question: Do we need to present a link without a token or code that they can click and then enter a it manually in a form rather than just clicking a URL that already includes the link?
