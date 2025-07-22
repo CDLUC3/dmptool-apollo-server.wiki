@@ -7,7 +7,7 @@ gives a general overview in one chart.
   - When the user submits the form to non-GET, non-HEAD or non-OPTION requests that take actions, the CSRF token is sent along with the data (such as a form submission, etc).  The receiving server verifies the CSRF token before allowing any actions.  This prevents third party web sites from hijacking the user's session to carry out their own nefarious actions such as changing their data or deleting their data based on a logged in session that already exists in their browser.  This works because the CSRF token is not known to 3rd party sites and is a not guessable.  The CSRF token is sent in response (and request) headers as `x-csrf-token`.
   - The tokens are sent and verified as part of `csrf.ts` middleware on the backend. 
 
-```
+
 flowchart TD
   subgraph Client["User (Browser/Client)"]
     A1(Signup or Signin Request)
@@ -45,4 +45,3 @@ flowchart TD
   A4 --> B12 --> B13 --> B14 --> B15 --> D1(Session Ended)
 
   C1 --> A2
-```
