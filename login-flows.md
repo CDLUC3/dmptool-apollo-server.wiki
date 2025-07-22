@@ -112,7 +112,7 @@ flowchart TD
 
 ## Email Verification Diagram
 
-Email verification may be triggered by signing up for a non-SSO account or by creating a new email alias for an existing account (from user profile area)
+Email verification may be triggered by signing up for a non-SSO account or by creating a new email alias for an existing account or by choosing an icon for verifying email next to any unverified emails (from user profile area)
 
 ```mermaid
 flowchart TD
