@@ -3,4 +3,4 @@
 ## Index
 
 - Initial pass of the probable [[login flows]] for login, signup, verification
-- Unified diagram of the happy path for lower-level [[token management]] (for JS frontend and API).  See the main readme for more granular information.
+- Unified diagram of the happy path for lower-level [token management](JWT-token-flow) (for JS frontend and API).  See the main readme for more granular information.
